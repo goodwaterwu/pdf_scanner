@@ -1,0 +1,19 @@
+{
+  "name": "PDF Scanner",
+  "short_name": "PDF Scanner",
+  "description": "手機與電腦通用的文件掃描、自動偵測邊緣、四角拉平、銳利化濾鏡與多頁 PDF 輸出工具",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

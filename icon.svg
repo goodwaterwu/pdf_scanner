@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Corner brackets -->
+  <path d="M110 170 V110 H170 M342 110 H402 V170 M402 342 V402 H342 M170 402 H110 V342"
+        fill="none" stroke="#38bdf8" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Document -->
+  <rect x="156" y="136" width="200" height="240" rx="18" fill="#f8fafc"/>
+  <rect x="188" y="176" width="100" height="16" rx="8" fill="#94a3b8"/>
+  <rect x="188" y="212" width="136" height="14" rx="7" fill="#cbd5e1"/>
+  <rect x="188" y="242" width="136" height="14" rx="7" fill="#cbd5e1"/>
+  <rect x="188" y="272" width="96" height="14" rx="7" fill="#cbd5e1"/>
+  <!-- PDF badge -->
+  <rect x="248" y="308" width="84" height="40" rx="10" fill="#ef4444"/>
+  <text x="290" y="335" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#ffffff">PDF</text>
+  <!-- Scan beam -->
+  <rect x="120" y="250" width="272" height="10" rx="5" fill="url(#scan)"/>
+</svg>
